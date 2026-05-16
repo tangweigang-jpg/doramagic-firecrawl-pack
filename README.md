@@ -18,7 +18,7 @@ Languages: English | [中文](./README.zh-CN.md)
 2. **Preview** the copyable prompt in `01_PROMPT_PREVIEW.md`.
 3. **Verify** behavior with `06_EVALS/smoke_check.md`, then recover with `03_PITFALL_LOG.md` if it fails.
 
-Quick links: [Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md)
+Quick links: [Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md) · [Manual](./05_HUMAN_MANUAL.md)
 
 ---
 
