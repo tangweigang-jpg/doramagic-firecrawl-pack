@@ -2,22 +2,24 @@
 
 ## About
 
-Description: Web-to-AI Context Pack for AI coding agents: ready-to-use AGENTS.md, CLAUDE.md, evals, and pitfall recovery for firecrawl/firecrawl.
+Description: Firecrawl AI context pack for Claude Code, Codex, Cursor, and Aider: AGENTS.md, CLAUDE.md, prompts, evals, pitfalls, and verification notes for firecrawl/firecrawl.
 
-Homepage: https://doramagic.ai/projects/firecrawl/
+Homepage: https://doramagic.ai/zh/projects/firecrawl/
 
 Topics:
 
+- firecrawl
+- ai-context-pack
+- ai-coding-agent
+- agents-md
+- claude-code
+- codex
+- cursor
 - ai
 - ai-agents
 - ai-crawler
 - ai-scraping
-- crawler
-- data-extraction
-- firecrawl
-- html-to-markdown
-- web-to-ai
-- pitfall-recovery
+- ai-search
 
 ## Interaction Settings
 
@@ -33,9 +35,8 @@ Social preview: upload-ready asset available at `assets/social-preview.svg`; rec
 
 ## Metadata Rationale
 
-- Name follows the `doramagic-{project-slug}-pack` pattern for consistency across Doramagic packs.
-- Description includes: upstream keyword (`firecrawl`), capability-pack type, concrete outcome (`web-to-AI context`), and host artifact keywords (`AGENTS.md`, `CLAUDE.md`).
-- Topics stay focused on upstream domain (`firecrawl`, `crawler`, `data-extraction`), agent host (`ai-agents`), use case (`ai-crawler`, `web-to-ai`), and pack differentiator (`pitfall-recovery`).
-- Topics count: 10 (within the 8-12 range).
-- Issues enabled from day one to capture early traffic-quality signals (bug reports, usage questions, pitfall additions).
-- No badges or landing-page CTAs in the repo description — trust signals come from pack contents, not shields.
+- Name keeps the `doramagic-{project-slug}-pack` pattern.
+- Description is unique per repository and frames the asset as a project-specific AI context pack, not a generic Doramagic backlink.
+- Topics combine upstream/project discovery terms with AI coding agent host terms.
+- Homepage points to the best currently available Doramagic project page for structured manual and SEO/GEO continuity.
+- Issue templates collect bug reports, usage questions, and pitfall reports as early traffic-quality signals.
