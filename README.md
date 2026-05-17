@@ -1,4 +1,4 @@
-# firecrawl Doramagic Pack
+# Firecrawl AI Context Pack for Claude Code, Codex, Cursor, and Aider
 
 Pack version: `v1.0.0` · Last updated: `2026-05-14`
 
@@ -9,6 +9,8 @@ Pack version: `v1.0.0` · Last updated: `2026-05-14`
 Languages: English | [中文](./README.zh-CN.md)
 
 > **This is an independent capability pack.** It is not affiliated with or endorsed by firecrawl/firecrawl unless explicitly stated.
+
+This is an independent AI context resource pack for firecrawl/firecrawl.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 ---
 
@@ -38,49 +40,8 @@ This pack gives an AI coding agent the guardrails to handle all five failure mod
 
 ## When This Helps
 
-Use this pack when you want an AI agent to work with `firecrawl/firecrawl` as a **web-to-AI context pipeline** and you need the agent to:
+Use this pack when you want an AI coding agent to understand the upstream project context, setup boundaries, common pitfalls, and verification steps before it edits files, installs dependencies, or claims the tool is ready.
 
-- Respect robots.txt before crawling
-- Stop before a crawl scope balloons
-- Handle JavaScript-rendered pages that return empty from naive scrapers
-- Verify output quality before handing it to a downstream model
-- Recover from installation, permission, or runtime failures without guessing
-
-Do **not** use this pack if you need a hosted Firecrawl API key setup wizard — this pack is for AI coding agents that need behavioral guardrails, not end-user UX.
-
----
-
-## AGENTS.md for Claude Code and AI Coding Agents
-
-Use `AGENTS.md` for agent hosts that support repository instructions. Use `CLAUDE.md` when Claude Code is the target host.
-
-- [AGENTS.md](./AGENTS.md) — full instructions for AI coding agents
-- [CLAUDE.md](./CLAUDE.md) — Claude Code specific runtime instructions
-
----
-
-## Pitfalls and Recovery
-
-Start with `03_PITFALL_LOG.md` when setup, permissions, runtime behavior, or verification fails. Top 3 most actionable pitfalls are at the top of the log for fast triage. Full log contains 21 entries with source-linked evidence.
-
-- [Pitfall Log](./03_PITFALL_LOG.md)
-
----
-
-## What This Pack Adds vs Upstream
-
-| | Upstream firecrawl docs | This Doramagic Pack |
-|---|---|---|
-| Agent host instructions | No | Yes — AGENTS.md + CLAUDE.md |
-| Crawl scope boundaries | Docs mention limits | Enforced via explicit limits + risk card |
-| robots.txt handling | Generic warning | Recovery steps with check sequence |
-| JavaScript rendering traps | Not documented as agent failure mode | Named failure signal + recovery table |
-| Cost/rate-limit surprises | Not covered | Named boundary card + stop conditions |
-| Output quality acceptance | Not covered | Smoke eval with check list |
-| Pitfall log with source links | Not covered | 21-item log, top 3 immediately actionable |
-| Eval suite | Not covered | smoke, boundary, failure checks |
-
----
 
 ## What You Get
 
